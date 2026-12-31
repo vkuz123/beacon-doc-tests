@@ -81,7 +81,7 @@ jobs:
         env:
           TOPICARY_SECRET: ${{ secrets.TOPICARY_DOCTEST_SECRET }}
           TOPICARY_WEBHOOK_URL: "https://www.topicary.com/api/v1/webhooks/doctest"
-          TOPICARY_CONNECTION_ID: "6d465079-21e5-4a83-b163-0b5fa1b7ac64"
+          TOPICARY_CONNECTION_ID: "5d34b194-1330-4637-bac9-0769d447a7c3"
         run: |
           set -euo pipefail
           node <<'NODE'
